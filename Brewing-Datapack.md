@@ -55,25 +55,116 @@
 #### **`expanded`**
 **`必备`**   
 **类型: JsonArray**  
-**可选元素:`capacity` `catalysts` `augmentation`**  
+**可选元素:[`capacity`](https://github.com/Mega32K/revelationfix/wiki/Brewing-Datapack#%E5%AE%B9%E9%87%8F%E5%89%82%E5%86%85%E5%AE%B9) `catalysts` `augmentation`**  
 定义你要应用的扩展内容。
   
 #### **`conditions`**
 **`必备`**   
 **类型: JsonArray**   
-加载条件，不满足时不注册任何内容(用法和原版的一样)。
+加载条件，不满足时不注册任何内容(用法和原版的`conditions`一样)。
 
 ***
 
 ### 容量剂内容
-容量剂`capacity`是**`可选`**的。
+容量剂`capacity`是 **`可选`** 的。
 #### **`item`**
 **`必备`**  
 **类型: String**   
-该容量剂的注册名，若原本就有此容量剂为本物品，则覆盖原本容量剂的等级。 
+该容量剂物品的注册名，若原本就有此物品的容量剂，则覆盖原本容量剂的等级。 
+  
   
 #### **`level`**
 **`必备`**  
 **类型: int**   
 **范围: [0, 7]**   
 该容量剂的等级。
+
+***
+
+### 催化剂内容
+催化剂`catalysts`是 **`可选`** 的。
+#### **`type`**
+**`必备`**  
+**类型: String**   
+**允许值: [`normal_item`, `entity_brew`]**  
+该催化剂的类型。  
+  
+* normal_item: 物品催化剂  
+* entity_brew：实体催化剂  
+  
+  
+#### **`item`**
+**`特殊条件时必备`**  
+**类型: String**   
+该物品催化剂物品的注册名。  
+若原本就有此物品催化剂，则覆盖原本物品催化剂。
+> 当催化剂类型为`normal_item`时必备。
+  
+  
+#### **`entity`**
+**`特殊条件时必备`**  
+**类型: String**   
+该实体催化剂实体的注册名。  
+若原本就有此实体催化剂，则覆盖原本实体催化剂。
+> 当催化剂类型为`entity_brew`时必备。
+  
+  
+#### **`effect`**
+**`必备`**  
+**类型: String**   
+该催化剂所会产生的药水效果的注册名。 
+  
+  
+#### **`capacityExtra`**
+**`可选`**  
+**类型: int**   
+**默认值: 0**  
+该催化剂的额外容量占用。 
+  
+  
+#### **`soulCost`**
+**`必备`**  
+**类型: int**    
+该催化剂的灵魂消耗值。
+  
+  
+#### **`duration`**
+**`可选`**  
+**类型: int**   
+**默认值: 1**  
+该催化剂的默认药剂效果持续时间(tick)。
+> 即时药水效果建议不选此项。 
+
+***
+
+### 增强剂内容
+容量剂`augmentation`是 **`可选`** 的。
+#### **`item`**
+**`必备`**  
+**类型: String**   
+该增强剂物品的注册名，若原本就有此物品的增强剂，则覆盖原本增强剂。 
+  
+  
+#### **`modifier`**
+**`必备`**  
+**类型: String**   
+**允许值: [`duration`, `amplifier`, `aoe`, `linger`, `quaff`, `velocity`, `aquatic`, `fire_proof`]**  
+该增强剂的增强类型。  
+不同的类型有不同的最大等级限制，详情见其对应表。 
+  
+  
+#### **`level`**
+**`必备`**  
+**类型: int**   
+**范围: [1, 增强剂的`modifier`的最大等级]**   
+该增强剂的等级。  
+增强剂的等级范围是特殊的，具体见下方对应表 :  
+**增强类型   ->   最大等级**  
+![duration  ->  4](https://img.shields.io/badge/duration-4-ecebe6?labelColor=B446C6&style=for-the-badge)  
+![amplifier  ->  4](https://img.shields.io/badge/amplifier-4-ecebe6?labelColor=B446C6&style=for-the-badge)  
+![aoe  ->  4](https://img.shields.io/badge/aoe-4-ecebe6?labelColor=B446C6&style=for-the-badge)  
+![lingering  ->  4](https://img.shields.io/badge/lingering-4-ecebe6?labelColor=B446C6&style=for-the-badge)  
+![quaff  ->  4](https://img.shields.io/badge/quaff-4-ecebe6?labelColor=B446C6&style=for-the-badge)  
+![velocity  ->  4](https://img.shields.io/badge/lingering-4-ecebe6?labelColor=B446C6&style=for-the-badge)  
+![isAquatic  ->  1](https://img.shields.io/badge/isAquatic-1-ecebe6?labelColor=B446C6&style=for-the-badge)  
+![isFireProof  ->  1](https://img.shields.io/badge/isFireProof-1-ecebe6?labelColor=B446C6&style=for-the-badge)   
