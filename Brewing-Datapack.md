@@ -160,11 +160,11 @@
 该增强剂的等级。  
 增强剂的等级范围是特殊的，具体见下方对应表 :  
 **增强类型   ->   最大等级**  
-![duration  ->  4](https://img.shields.io/badge/duration-4-ecebe6?labelColor=B446C6&style=for-the-badge)  
-![amplifier  ->  4](https://img.shields.io/badge/amplifier-4-ecebe6?labelColor=B446C6&style=for-the-badge)  
-![aoe  ->  4](https://img.shields.io/badge/aoe-4-ecebe6?labelColor=B446C6&style=for-the-badge)  
-![lingering  ->  4](https://img.shields.io/badge/lingering-4-ecebe6?labelColor=B446C6&style=for-the-badge)  
-![quaff  ->  4](https://img.shields.io/badge/quaff-4-ecebe6?labelColor=B446C6&style=for-the-badge)  
-![velocity  ->  4](https://img.shields.io/badge/lingering-4-ecebe6?labelColor=B446C6&style=for-the-badge)  
+![duration  ->  5](https://img.shields.io/badge/duration-5-ecebe6?labelColor=B446C6&style=for-the-badge)  
+![amplifier  ->  5](https://img.shields.io/badge/amplifier-5-ecebe6?labelColor=B446C6&style=for-the-badge)  
+![aoe  ->  5](https://img.shields.io/badge/aoe-5-ecebe6?labelColor=B446C6&style=for-the-badge)  
+![lingering  ->  5](https://img.shields.io/badge/lingering-5-ecebe6?labelColor=B446C6&style=for-the-badge)  
+![quaff  ->  5](https://img.shields.io/badge/quaff-5-ecebe6?labelColor=B446C6&style=for-the-badge)  
+![velocity  ->  5](https://img.shields.io/badge/lingering-5-ecebe6?labelColor=B446C6&style=for-the-badge)  
 ![isAquatic  ->  1](https://img.shields.io/badge/isAquatic-1-ecebe6?labelColor=B446C6&style=for-the-badge)  
 ![isFireProof  ->  1](https://img.shields.io/badge/isFireProof-1-ecebe6?labelColor=B446C6&style=for-the-badge)   
