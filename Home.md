@@ -1,1 +1,1 @@
-Welcome to the revelationfix wiki!
+Welcome to the Goety Revelation wiki!
