@@ -55,7 +55,7 @@
 #### **`expanded`**
 **`必备`**   
 **类型: JsonArray**  
-**可选元素:[`capacity`](https://github.com/Mega32K/revelationfix/wiki/Brewing-Datapack#%E5%AE%B9%E9%87%8F%E5%89%82%E5%86%85%E5%AE%B9) `catalysts` `augmentation`**  
+**可选元素:[`capacity`](https://github.com/Mega32K/revelationfix/wiki/Brewing-Datapack#%E5%AE%B9%E9%87%8F%E5%89%82%E5%86%85%E5%AE%B9) [`catalysts`](https://github.com/Mega32K/revelationfix/wiki/Brewing-Datapack#%E5%82%AC%E5%8C%96%E5%89%82%E5%86%85%E5%AE%B9) [`augmentation`](https://github.com/Mega32K/revelationfix/wiki/Brewing-Datapack#%E5%A2%9E%E5%BC%BA%E5%89%82%E5%86%85%E5%AE%B9)**  
 定义你要应用的扩展内容。
   
 #### **`conditions`**
