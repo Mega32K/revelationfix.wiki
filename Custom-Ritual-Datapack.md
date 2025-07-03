@@ -32,7 +32,7 @@
             "block" : "minecraft:smithing_table"
           },
           {
-            "block" : "minecraft:anvil"
+            "block" : "#minecraft:anvil"
           },
           {
             "block" : "goety_revelation:runestone_engraved_table"
@@ -65,7 +65,7 @@
             "block" : "minecraft:smithing_table"
           },
           {
-            "block" : "minecraft:anvil"
+            "block" : "#minecraft:anvil"
           },
           {
             "block" : "goety_revelation:runestone_engraved_table"
@@ -78,6 +78,6 @@
 这里定义了所需要的方块。  
 总共需要：
 * [锻造台](https://minecraft.wiki/w/Smithing_Table) x 1
-* [铁砧](https://minecraft.wiki/w/Anvil) x 1
+* [含有铁砧tag的方块](https://minecraft.wiki/w/Anvil) x 1
 * 符文镶嵌台 x 1
 * [充满熔岩的炼药锅](https://minecraft.wiki/w/Cauldron#Holding_lava) x 1
